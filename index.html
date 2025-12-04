@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Simulación CPU en Realidad Aumentada</title>
+    <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
+    <script src="https://cdn.rawgit.com/jeromeetienne/AR.js/2.0.3/aframe/build/aframe-ar.js"></script>
+  </head>
+  <body style="margin: 0; overflow: hidden;">
+    <a-scene embedded arjs>
+      <!-- Usa el marcador 'hiro' (puedes imprimirlo) -->
+      <a-marker preset="hiro">
+        
+        <!-- Tu modelo OBJ -->
+        <a-entity 
+          obj-model="obj: url(E:\proyecto wendy\models\corei7.obj); mtl: url(E:\proyecto wendy\models\corei7.mtl)" 
+          scale="0.5 0.5 0.5"
+          rotation="0 0 0"
+          position="0 0 0">
+        </a-entity>
+
+        <!-- Texto educativo -->
+        <a-text 
+          value="CPU: Unidad Central de Procesamiento" 
+          position="0 0.5 0" 
+          color="#FFD700" 
+          scale="1.5 1.5 1.5">
+        </a-text>
+        
+        <a-text 
+          value="ALU: Ejecuta operaciones aritméticas y lógicas" 
+          position="0 -0.5 0" 
+          color="#00FFFF" 
+          scale="1.3 1.3 1.3">
+        </a-text>
+
+      </a-marker>
+
+      <a-entity camera></a-entity>
+    </a-scene>
+  </body>
+</html>
